@@ -18,3 +18,8 @@ More advanced filters can be set by hovering over the right upper corner of a co
 **Rearrange Players / Server Details / Rules**  
 When you start dragging the "Player" or another label from the bottom right corner of the window you will see hints on the screen where you can move the info window to. You can make it share the same area as another window by dropping it on the center, which will add selection tabs on the bottom. Or you can dock it to a border of an information window or the border of the whole application window.  
 Using the little pin symbol on the upper right corner of an information window, you can make it auto-hide. If you hover the mouse over the side label of the hidden info window, it will be opened again. Click the pin again to make the window stay.
+
+Compiling from Source
+---------------------
+While my own source code is open-source, it uses the commercial WinForms user interface library from DevExpress.  
+You can [download a Free Trial](https://www.devexpress.com/Products/NET/Controls/WinForms/demos.xml) which will show a license reminder screen every time you compile or start the program.
