@@ -1,6 +1,6 @@
 SteamServerBrowser is a generic server browser that queries Valve's or custom master servers to get a list of game servers. It is similar to the server browser built into the Steam client, but with fewer bugs and powerful client-side filter functions.
 
-![screenshot](http://beham.biz/SteamServerBrowser/ServerBrowser.png)
+![screenshot](http://beham.biz/SteamServerBrowser/SteamServerBrowser.png)
 
 How To
 ------
