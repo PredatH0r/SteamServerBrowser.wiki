@@ -22,7 +22,8 @@ The filters are store individually for each tab. You can create multiple tabs fo
 Clicking on a column header switches between ascending and descending sort order. You can use Ctrl+Click to remove the sorting from a column and Shift+Click to add additional sorting criteria. The Ping column is added automatically as a last criteria, if not specified manually.
 
 **Master Server Query vs. Filters**  
-Some filter fields like "Include Tags" exist in two places. The fields in the "Master Server Query" are sent to the Steam master server and pre-filter the list of servers your browser receives. This is useful if you are only interested in a small subset of available servers, of when the full list is too large and would be truncated by the Master's trottle: **Each IP is restricted to receive 30 UDP packets per minute**.
+Some filter fields like "Include Tags" exist in two places. The fields in the "Master Server Query" are sent to the Steam master server and pre-filter the list of servers your browser receives. This is useful if you are only interested in a small subset of available servers, of when the full list is too large and would be truncated by the Master's trottle:  
+**Each IP is restricted to receive 30 UDP packets per minute**. That's either one query truncated after 6930 server addresses, or 2 queries with a total number \>6930 ... Once you reach the limit, you have to wait a minute.
 
 The fields in the "Filter" panel are applied after you receive the server list, allow more flexibility and are not subject to any throtteling.
 
